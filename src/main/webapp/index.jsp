@@ -2,19 +2,34 @@
 <html lang="fr">
 <head>
     <meta charset="UTF-8">
-    <title>Gestion des étudiants</title>
 </head>
 <body>
-    <h1>Gestion des étudiants</h1>
-    <h2>Ajouter un étudiant</h2>
+    <h2>Formulaire de bienvenue</h2>
+
     <form action="bonjour" method="get">
-        <label>Nom :</label>
-        <input type="text" name="nom" required>
+
+        <label for="nom">Nom :</label>
+        <input
+            type="text"
+            id="nom"
+            name="nom"
+        >
+
         <br><br>
-        <label>Prénom :</label>
-        <input type="text" name="prenom" required>
+
+        <label for="prenom">Prénom :</label>
+        <input
+            type="text"
+            id="prenom"
+            name="prenom"
+        >
+
         <br><br>
-        <button type="submit">Envoyer</button>
+
+        <button type="submit">
+            Envoyer
+        </button>
+
     </form>
 </body>
 </html>
